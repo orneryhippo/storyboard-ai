@@ -1,0 +1,5 @@
+{
+  "name": "StoryBoard AI",
+  "description": "Transform your scripts into visual storyboards using Gemini 3 Pro. Features script analysis, high-quality image generation, and an AI assistant.",
+  "requestFramePermissions": []
+}
